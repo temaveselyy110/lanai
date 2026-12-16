@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Аліна, англійська онлайн</title>
+<meta name="description" content="Онлайн-заняття з англійської в Zoom для дітей і дорослих. Ціни та запис на урок чи консультацію прямо на сайті.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f2f7f6;--card:#fff;--ink:#123b3a;--mute:#4f6b69;--line:#cbdedb;--acc:#ffc83d;--on:#1d2b2a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f2221;--card:#17302f;--ink:#e8f4f2;--mute:#a3c0bd;--line:#315250}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f2221;--card:#17302f;--ink:#e8f4f2;--mute:#a3c0bd;--line:#315250}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:hidden}
+main{max-width:760px;margin:auto;padding:0 18px 32px}
+h1,h2{font-family:Unbounded,system-ui,sans-serif;line-height:1.2}
+h1{font-size:clamp(1.8rem,7vw,2.9rem);margin:0 0 12px}
+h2{font-size:1.2rem;margin:40px 0 12px}
+p{margin:6px 0}
+.mute{color:var(--mute)}
+.opts,.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
+.days{grid-template-columns:repeat(auto-fill,minmax(92px,1fr))}
+button,input,select,textarea{font:inherit;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:10px;padding:10px 12px}
+button{cursor:pointer}
+button[aria-pressed="true"],.go{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:700}
+button:disabled{opacity:.5;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+form{display:grid;gap:10px}
+label{display:grid;gap:4px}
+input,select{width:100%}
+.box{background:var(--card);border-radius:14px;padding:14px 16px;margin-top:10px;overflow-wrap:anywhere}
+a{color:inherit}
+a.go{color:var(--on);display:inline-block;text-decoration:none;border-radius:10px;padding:11px 18px;margin-top:10px}
+.hero{background:#2342c0;color:#fff;padding:48px 18px 56px}
+.hero a{color:var(--on)}
+.wrap{max-width:860px;margin:auto}
+.hero .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px;align-items:center}
+.bubble{max-width:85%;padding:14px 18px;border-radius:22px 22px 22px 4px;background:#fff;color:#1d2b4a;font:600 1.05rem/1.4 Unbounded,system-ui,sans-serif;margin:10px 0}
+.bubble.me{margin-left:auto;background:var(--acc);border-radius:22px 22px 4px 22px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}
+.facts b{display:block;font:600 1.5rem Unbounded,system-ui,sans-serif}
+section{margin-top:48px}
+.price{display:flex;flex-direction:column;justify-content:space-between;gap:10px;margin:0}
+.price b{font:600 1.7rem Unbounded,system-ui,sans-serif}
+ol{padding-left:20px}
+details{background:var(--card);border-radius:12px;padding:12px 16px;margin-top:8px}
+summary{cursor:pointer;font-weight:700}
+footer{text-align:center;margin-top:48px}
+.ok{border:2px solid var(--acc)}
+.err{border:2px solid #d9534f}
+.days p{grid-column:1/-1}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<div><h1>Заговоріть англійською з Аліною</h1>
+<p>Онлайн-заняття в Zoom для дітей і дорослих. Можна починати з повного нуля.</p>
+<a class="go" href="#book">Обрати час</a></div>
+<div lang="en"><div class="bubble">I can’t speak English…</div><div class="bubble me">Not yet. Let’s start!</div><div class="bubble">Okay. Hello, Alina!</div></div>
+</div></header>
+<main>
+<section class="facts"><div><b>5</b>років досвіду</div><div><b>100+</b>учнів</div><div><b>1</b>година урок</div></section>
+<section><h2>Про викладачку</h2><p>Мене звати Аліна, я маю вищу освіту й навчаю англійської дітей та дорослих. Підійде будь-який рівень: і перше знайомство з мовою, і продовження навчання.</p></section>
+<section><h2>Ціни</h2><div class="opts">
+<div class="box price"><p>Урок для дитини</p><b>1100 грн</b><p class="mute">1 година, до 18 років</p><button type="button" data-t="0">Обрати</button></div>
+<div class="box price"><p>Урок для дорослого</p><b>800 грн</b><p class="mute">1 година</p><button type="button" data-t="1">Обрати</button></div>
+<div class="box price"><p>Консультація</p><b>499 грн</b><p class="mute">Знайомство та обговорення мети</p><button type="button" data-t="2">Обрати</button></div>
+</div></section>
+<section><h2>Як почати</h2><ol><li>Оберіть тип заняття, день і час.</li><li>Залиште ім’я, вік і телефон.</li><li>Отримайте підтвердження та посилання на заняття.</li></ol></section>
+<section><h2 id="book">Запис</h2><div class="opts" id="types"></div>
+<h2>День</h2>
+<div class="days" id="days"></div>
+<h2>Час за Києвом</h2>
+<div class="days" id="times"></div>
+<h2>Ваші дані</h2>
+<form id="f">
+<label>Ім’я учня<input name="name" required maxlength="60" autocomplete="name"></label>
+<label>Вік учня<input name="age" type="number" min="4" max="99" required></label>
+<label>Телефон (для дитини — батьків)<input name="phone" type="tel" required maxlength="30" autocomplete="tel"></label>
+<label>Рівень<select name="level"><option>З нуля</option><option>Початковий</option><option>Середній</option><option>Високий</option><option>Не знаю</option></select></label>
+<label style="display:flex;gap:8px"><input type="checkbox" required style="width:auto">Згоден(на) на обробку даних. Якщо учню менше 18, записують батьки.</label>
+<button class="go" id="send">Записатися</button>
+</form>
+<div class="box" id="msg" role="status" aria-live="polite">Оберіть тип заняття, день і час.</div></section>
+
+<section><h2>Часті запитання</h2>
+<details><summary>Я зовсім не знаю англійської. Мені підійде?</summary><p>Так, можна починати з нуля.</p></details>
+<details><summary>Хто записує дитину?</summary><p>Батьки. У формі вкажіть свій телефон та вік дитини.</p></details>
+<details><summary>Коли можна займатися?</summary><p>У робочі години Аліни, якщо обраний час вільний у розкладі.</p></details>
+</section>
+<footer class="mute">Англійська з Аліною</footer>
+</main>
+<script>
+const USER="tema-veselyy-n8wdbk";
+const TZ="Europe/Kyiv";
+const API="https://api.cal.com/v2";
+const FALLBACK="https://cal.com/"+USER;
+const T=[
+ {name:"Урок для дитини",info:"1100 грн, 1 година",slug:"child-lesson",minAge:4,maxAge:17},
+ {name:"Урок для дорослого",info:"800 грн, 1 година",slug:"adult-lesson",minAge:18,maxAge:99},
+ {name:"Консультація",info:"499 грн",slug:"consultation",minAge:4,maxAge:99}
+];
+let failed=false,type=null,day=null,slot=null,slots={},loading=false,busy=false;
+const $=id=>document.getElementById(id);
+const el=(tag,text,cls)=>{const n=document.createElement(tag);n.textContent=text;if(cls)n.className=cls;return n};
+const ymd=i=>new Date(Date.now()+i*864e5).toLocaleDateString("sv-SE",{timeZone:TZ});
+const nice=d=>new Date(d+"T12:00:00Z").toLocaleDateString("uk-UA",{weekday:"short",day:"numeric",month:"short",timeZone:"UTC"});
+const clock=iso=>new Date(iso).toLocaleTimeString("uk-UA",{timeZone:TZ,hour:"2-digit",minute:"2-digit",hour12:false});
+function say(text,cls,link){const m=$("msg");m.className="box"+(cls?" "+cls:"");m.textContent=text;if(link){m.append(" ");const a=el("a","Відкрити запис на Cal.com");a.href=FALLBACK;a.target="_blank";a.rel="noopener";m.append(a)}}
+function choice(box,text,on,off,click){const b=el("button",text);b.type="button";b.setAttribute("aria-pressed",on);b.disabled=off;b.onclick=click;box.append(b)}
+function draw(){
+ ["types","days","times"].forEach(i=>$(i).replaceChildren());
+ T.forEach((x,i)=>choice($("types"),x.name+": "+x.info,type===i,false,()=>pickType(i)));
+ if(type===null)$("days").append(el("p","Спершу оберіть тип заняття.","mute"));
+ else if(loading)$("days").append(el("p","Завантажую вільні дні…","mute"));
+ else{
+  const keys=Object.keys(slots).filter(k=>slots[k].length).sort();
+  if(!keys.length)$("days").append(el("p",failed?"Не вдалося завантажити дні. Причина під формою.":"Найближчим часом вільних годин немає.","mute"));
+  keys.forEach(k=>choice($("days"),nice(k),day===k,false,()=>{day=k;slot=null;draw()}));
+ }
+ if(day&&slots[day])slots[day].forEach(s=>choice($("times"),clock(s),slot===s,false,()=>{slot=s;draw()}));
+ else if(type!==null&&!loading)$("times").append(el("p","Оберіть день.","mute"));
+}
+async function pickType(i){
+ type=i;day=null;slot=null;slots={};loading=true;failed=false;draw();
+ try{
+  const url=API+"/slots?username="+encodeURIComponent(USER)+"&eventTypeSlug="+encodeURIComponent(T[i].slug)+"&start="+ymd(0)+"&end="+ymd(14)+"&timeZone="+encodeURIComponent(TZ);
+  const r=await fetch(url,{headers:{"cal-api-version":"2024-09-04"}});
+  const j=await r.json();
+  if(!r.ok)throw new Error("Cal.com "+r.status+" "+JSON.stringify(j.error||j).slice(0,200));
+  const out={};
+  for(const k in (j.data||{}))out[k]=(j.data[k]||[]).map(s=>s.start).filter(s=>new Date(s)>new Date());
+  slots=out;
+  if(Object.values(out).some(a=>a.length))say("Оберіть день і час, потім заповніть дані.");
+  else{console.warn("Cal.com slots",url,j);say("Не бачимо вільного часу тут. Перевірте напряму в Cal.com.","err",true);$("msg").lastChild.href=FALLBACK+"/"+T[i].slug;const d=el("p","Відповідь Cal.com: "+JSON.stringify(j).slice(0,300),"mute");$("msg").append(d)}
+ }catch(e){
+  slots={};failed=true;say("Не вдалося завантажити вільний час ("+e.message+").","err",true);
+ }
+ loading=false;draw();
+}
+$("f").onsubmit=async e=>{
+ e.preventDefault();
+ if(busy)return;
+ const d=Object.fromEntries(new FormData(e.target));
+ if(type===null||!day||!slot){say("Оберіть тип заняття, день і час.","err");return}
+ const t=T[type],age=+d.age;
+ if(age<t.minAge||age>t.maxAge){say("Тип заняття не відповідає віку: дитячий урок до 18 років, дорослий від 18.","err");return}
+ let phone=d.phone.replace(/[^\d+]/g,"");
+ if(/^0\d{9}$/.test(phone))phone="+38"+phone;else if(/^380\d{9}$/.test(phone))phone="+"+phone;
+ if(!/^\+\d{10,15}$/.test(phone)){say("Вкажіть телефон у форматі +380XXXXXXXXX.","err");return}
+ busy=true;$("send").disabled=true;say("Надсилаю запис…");
+ try{
+  const body={
+   start:new Date(slot).toISOString(),
+   username:USER,
+   eventTypeSlug:t.slug,
+   attendee:{name:d.name,phoneNumber:phone,timeZone:TZ,language:"uk"},
+   bookingFieldsResponses:{notes:"Вік учня: "+d.age+"\nТелефон: "+d.phone+"\nРівень: "+d.level}
+  };
+  const r=await fetch(API+"/bookings",{method:"POST",headers:{"Content-Type":"application/json","cal-api-version":"2026-02-25"},body:JSON.stringify(body)});
+  const j=await r.json().catch(()=>({}));
+  if(!r.ok||(j.status&&j.status!=="success"))throw new Error("book");
+  say("Готово! Запис створено: "+nice(day)+", "+clock(slot)+". Аліна отримала ваші дані.","ok");
+  e.target.reset();
+  const keepType=type;slot=null;day=null;
+  await pickType(keepType);
+  say("Готово! Запис створено. Аліна отримала ваші дані.","ok");
+ }catch(err){
+  say("Не вдалося створити запис. Можливо, цей час щойно зайняли. Спробуйте обрати інший час.","err",true);
+  await pickType(type);
+ }
+ busy=false;$("send").disabled=false;
+};
+document.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{pickType(+b.dataset.t);$("book").scrollIntoView({behavior:"smooth"})});
+draw();
+</script>
+</body>
+</html>
